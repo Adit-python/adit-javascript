@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Manipulasi Warna </title>
+    <style>
+        #btnUbah {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: all 0.2s ease; /* Membuat transisi jadi halus */
+        }
+
+        
+        #btnUbah:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px); /* Tombol sedikit naik */
+            box-shadow: 0 4px 8px rgba(188, 23, 23, 0.2);
+        }
+
+        /* Efek saat tombol diklik (ditekan) */
+        #btnUbah:active {
+            transform: translateY(0); /* Tombol kembali ke posisi semula */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            background-color: #123255;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="judul">Klik Tombol di Bawah!</h1>
+
+    <button id="btnUbah">Ubah Warna Jadi Hijau</button>
+
+    <script>
+        // mengambil elemen berdasarkan ID
+        const textJudul = document.getElementById('judul');
+        const tombol = document.getElementById('btnUbah');
+
+        //efek ketika tombol diklik
+        tombol.addEventListener('click', function() {
+            // Mengubah gaya warna teks menjadi hijau
+            textJudul.style.color = 'green';
+            textJudul.innerText = "Berhasil diubah warnanya!"
+        });
+    </script>
+
+</body>
+</html>
